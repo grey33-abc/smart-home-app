@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.3",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "expo-av": "^16.0.8",
+    "expo-linear-gradient": "^15.0.8",
+    "expo-notifications": "^0.32.15",
+    "expo-speech": "^14.0.8",
+    "express": "^5.2.1",
+    "mqtt": "^5.14.1",
+    "multer": "^2.0.2"
+  }
+}
